@@ -81,17 +81,17 @@
 ## About The Project
 
 [![Teezy Screen Shot][product-screenshot]](https://teezy-dev.vercel.app)
- 
+
 Teezy is my personal portfolio — a single-page site organized into distinct sections (Stack, Projects, Experience, Certifications, Testimonials) rather than a static one-pager. Pinned projects aren't hand-typed: they're pulled live from the GitHub GraphQL API, so the site reflects what I'm actually building, not a snapshot from whenever I last updated it.
- 
+
 The application features:
- 
+
 - Pinned GitHub repositories fetched live via the GitHub GraphQL API, with per-repo language and topic tags
 - Structured, data-driven sections for Experience, Certifications, and Testimonials rather than hardcoded markup
 - Logo lookups via logo.dev for certification issuers and project tech
 - A responsive mobile sidebar with scroll-lock and click-outside-to-close behavior
-This project emphasizes clean component architecture, server-side data fetching, and a consistent, restrained design system across every section rather than a grab-bag of styles.
- 
+  This project emphasizes clean component architecture, server-side data fetching, and a consistent, restrained design system across every section rather than a grab-bag of styles.
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ### Built With
@@ -102,7 +102,6 @@ This project emphasizes clean component architecture, server-side data fetching,
 - [![TailwindCSS][TailwindCSS]][TailwindCSS-url]
 - [![Bun][Bun]][Bun-url]
 - [![Biome][Biome]][Biome-url]
-
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -140,14 +139,14 @@ bun run dev
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ### Environment Variables
- 
+
 Create a `.env` file in the project root with the following:
- 
+
 ```env
  GITHUB_TOKEN=your_github_token
  VITE_LOGO_DEV_TOKEN=your_logo_dev_publishable_key
 ```
- 
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- USAGE EXAMPLES -->
@@ -248,7 +247,7 @@ Project Link: [https://github.com/ayemteezy/tic-tac-toe](https://github.com/ayem
 [product-screenshot]: public/images/og-image.jpg
 
 <!-- Shields.io badges. You can a comprehensive list with many more badges at: https://github.com/inttter/md-badges -->
- 
+
 [React]: https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB
 [React-url]: https://react.dev/
 [TypeScript]: https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white

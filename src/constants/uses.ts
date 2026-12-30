@@ -1,1 +1,1 @@
-export const USES_PREVIEW = ["vscode", "claude", "bash", "git", "figma"];
+export const USES_PREVIEW = ['vscode', 'claude', 'bash', 'git', 'figma']

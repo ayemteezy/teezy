@@ -1,19 +1,21 @@
-import { ConnectCard } from "@/components/cards/connect-card";
-import { FeatureCard } from "@/components/cards/feature-card";
-import { GlobeCard } from "@/components/cards/globe-card";
-import { TechStackCard } from "@/components/cards/tech-stack-card";
-import { UsesCard } from "@/components/cards/uses-card";
+import { AvailabilityCard } from '@/components/cards/availability-card'
+import { CapabilitiesCard } from '@/components/cards/capabilities-card'
+import { ExpertiseCard } from '@/components/cards/expertise-card'
+import { MethodologyCard } from '@/components/cards/methodology-card'
+import { WorkspaceCard } from '@/components/cards/workspace-card'
+import Scales from '@/components/ui/scales'
 
 export const Bento = () => {
-	return (
-		<div className="border-y">
-			<div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-9">
-				<ConnectCard />
-				<TechStackCard />
-				<FeatureCard />
-				<GlobeCard />
-				<UsesCard />
-			</div>
-		</div>
-	);
-};
+  return (
+    <div className="container border-y">
+      <div className="relative grid grid-cols-1 gap-2 border p-2 shadow md:grid-cols-2 lg:grid-cols-9">
+        <Scales />
+        <MethodologyCard />
+        <ExpertiseCard />
+        <CapabilitiesCard />
+        <AvailabilityCard />
+        <WorkspaceCard />
+      </div>
+    </div>
+  )
+}
